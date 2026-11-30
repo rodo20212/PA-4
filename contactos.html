@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Andino | Contactos</title>
+    <link rel="icon" type="image/png" href="img/Emblema de café entre montañas.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">Aroma Andino</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contactos.html">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="encabezado-pagina text-center">
+        <div class="container">
+            <p class="subtitulo">ESTAMOS PARA ATENDERTE</p>
+            <h1 class="titulo-seccion">Contáctanos</h1>
+            <p class="texto-gris">Escríbenos si tienes alguna consulta o deseas visitarnos.</p>
+        </div>
+    </header>
+
+    <section class="container seccion">
+        <div class="row">
+            <div class="col-lg-7 mb-4">
+                <div class="formulario">
+                    <h2>Envíanos un mensaje</h2>
+                    <form action="#" method="get">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" required minlength="3">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label for="motivo" class="form-label">Motivo de consulta</label>
+                                <select class="form-select" id="motivo" name="motivo" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option>Consulta sobre productos</option>
+                                    <option>Pedidos y reservas</option>
+                                    <option>Eventos</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                                    <label class="form-check-label" for="acepto">Acepto los términos y condiciones.</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn boton-cafe">Enviar consulta</button>
+                                <button type="reset" class="btn boton-borde">Limpiar</button>
+                            </div>
+                        </div>
+                    </form>
+                    <p class="texto-pequeno mt-3">Este formulario es una demostración académica. Valida los campos, pero todavía no envía mensajes a un correo.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-5 mb-4">
+                <div class="informacion">
+                    <h2>Información de la cafetería</h2>
+                    <p class="texto-gris">Nos encantará recibirte y compartir contigo una buena taza de café.</p>
+                    <p><i class="bi bi-geo-alt icono-contacto"></i> <strong>Dirección:</strong><br>Av. Los Cafetales 245, Lima, Perú</p>
+                    <p><i class="bi bi-telephone icono-contacto"></i> <strong>Teléfono:</strong><br>(01) 555-0184</p>
+                    <p><i class="bi bi-envelope icono-contacto"></i> <strong>Correo:</strong><br>hola@aromaandino.example</p>
+                    <p><i class="bi bi-clock icono-contacto"></i> <strong>Horario:</strong><br>Lunes a sábado, 8:00 a. m. a 8:00 p. m.</p>
+                    <img src="img/cafe-latte.jpg" class="img-fluid imagen-contacto" alt="Café latte">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pie">
+        <div class="container text-center">
+            <p>© 2026 Aroma Andino. Todos los derechos reservados.</p>
+            <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.tiktok.com/"><i class="bi bi-tiktok"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

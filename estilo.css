@@ -1,0 +1,319 @@
+/* ESTILOS DE AROMA ANDINO */
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    color: #302820;
+    background-color: #ffffff;
+}
+
+.logo {
+    color: #60432f;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.nav-link {
+    color: #51483f;
+    margin-left: 12px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #9a704d;
+}
+
+/* Colores y botones */
+.boton-cafe {
+    background-color: #684936;
+    color: white;
+    border: 1px solid #684936;
+    padding: 10px 22px;
+    border-radius: 4px;
+}
+
+.boton-cafe:hover {
+    background-color: #493326;
+    color: white;
+}
+
+.boton-borde {
+    color: #684936;
+    border: 1px solid #684936;
+    padding: 10px 22px;
+    border-radius: 4px;
+}
+
+.boton-borde:hover {
+    background-color: #684936;
+    color: white;
+}
+
+/* Página de inicio */
+.inicio {
+    background-color: #f5f0e9;
+    padding: 75px 0;
+}
+
+.subtitulo {
+    color: #8a6244;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.inicio h1 {
+    color: #30251d;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.inicio h1 span {
+    color: #8a6244;
+    font-style: italic;
+}
+
+.texto-inicio {
+    color: #746b63;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.imagen-carrusel {
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Secciones */
+.seccion {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.titulo-seccion {
+    color: #30251d;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.texto-gris {
+    color: #77716b;
+    line-height: 1.7;
+}
+
+.producto {
+    border: 1px solid #e8e0d7;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.producto img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.producto h3 {
+    color: #493326;
+    font-size: 21px;
+}
+
+.producto p {
+    color: #77716b;
+}
+
+.precio {
+    color: #8a6244 !important;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.frase {
+    background-color: #f5f0e9;
+    padding: 55px 0;
+}
+
+.frase h2 {
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.frase p {
+    color: #77716b;
+    margin: 15px 0 25px;
+}
+
+/* Página Nosotros y Contactos */
+.encabezado-pagina {
+    background-color: #f5f0e9;
+    padding: 55px 0;
+}
+
+.imagen-nosotros {
+    width: 100%;
+    border-radius: 7px;
+}
+
+.fondo-claro {
+    background-color: #faf8f5;
+}
+
+.valor {
+    background-color: white;
+    border: 1px solid #e8e0d7;
+    padding: 30px 20px;
+    border-radius: 5px;
+}
+
+.valor h3 {
+    color: #493326;
+    font-size: 21px;
+}
+
+.valor p,
+.persona p {
+    color: #77716b;
+}
+
+.icono {
+    color: #8a6244;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.persona {
+    border: 1px solid #e8e0d7;
+    border-radius: 5px;
+    padding: 30px;
+}
+
+.persona h3 {
+    color: #493326;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.iniciales {
+    width: 90px;
+    height: 90px;
+    line-height: 90px;
+    margin: auto;
+    border-radius: 50%;
+    background-color: #e8d9c9;
+    color: #684936;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.formulario,
+.informacion {
+    border: 1px solid #e8e0d7;
+    border-radius: 5px;
+    padding: 28px;
+    height: 100%;
+}
+
+.formulario h2,
+.informacion h2 {
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.form-control,
+.form-select {
+    border-color: #d9cec2;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #8a6244;
+    box-shadow: 0 0 0 0.15rem rgba(138, 98, 68, 0.15);
+}
+
+.icono-contacto {
+    color: #8a6244;
+    margin-right: 7px;
+}
+
+.imagen-contacto {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.texto-pequeno {
+    color: #817970;
+    font-size: 12px;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #302820;
+    color: white;
+    padding: 25px 0;
+}
+
+.pie p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.pie a {
+    color: white;
+    font-size: 20px;
+    margin: 0 9px;
+}
+
+.pie a:hover {
+    color: #d2b79c;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+    .inicio {
+        padding: 45px 0;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    .imagen-carrusel {
+        height: 280px;
+        margin-top: 20px;
+    }
+
+    .titulo-seccion {
+        font-size: 30px;
+    }
+
+    .seccion {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .formulario,
+    .informacion {
+        padding: 20px;
+    }
+}
